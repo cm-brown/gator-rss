@@ -39,6 +39,7 @@ func main() {
 	appCommands.register("reset", handlerReset)
 	appCommands.register("users", handlerGetUsers)
 	appCommands.register("agg", handlerAgg)
+	appCommands.register("addfeed", handlerAddfeed)
 
 	if len(os.Args) < 2 {
 		fmt.Println("must provide a command")
